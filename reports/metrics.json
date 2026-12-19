@@ -1,0 +1,80 @@
+{
+  "dataset": {
+    "skus": 60,
+    "days": 73,
+    "rows": 2640,
+    "leaky_rows": 2640,
+    "dates": [
+      "2026-10-01",
+      "2026-12-12"
+    ]
+  },
+  "protocols": {
+    "random": {
+      "rows": 528,
+      "mae": 3.126,
+      "wape": 0.7692,
+      "bias": 0.0592,
+      "under_1_unit_share": 0.358
+    },
+    "last_block": {
+      "rows": 840,
+      "mae": 3.496,
+      "wape": 0.7986,
+      "bias": -0.1779,
+      "under_1_unit_share": 0.2964
+    },
+    "rolling_origin": {
+      "rows": 1680,
+      "mae": 3.375,
+      "wape": 0.8107,
+      "bias": 0.036,
+      "under_1_unit_share": 0.2869,
+      "folds": 2,
+      "test_rows_per_fold": [
+        840,
+        840
+      ]
+    }
+  },
+  "leak": {
+    "centred_window_random": {
+      "rows": 528,
+      "mae": 2.189,
+      "wape": 0.5385,
+      "bias": 0.0686,
+      "under_1_unit_share": 0.4924
+    },
+    "centred_window_backtest": {
+      "rows": 1680,
+      "mae": 2.087,
+      "wape": 0.5013,
+      "bias": -0.0278,
+      "under_1_unit_share": 0.525,
+      "folds": 2,
+      "test_rows_per_fold": [
+        840,
+        840
+      ]
+    },
+    "target_feature_random": {
+      "rows": 528,
+      "mae": 0.055,
+      "wape": 0.0134,
+      "bias": -0.0029,
+      "under_1_unit_share": 0.9924
+    },
+    "target_feature_backtest": {
+      "rows": 1680,
+      "mae": 0.092,
+      "wape": 0.0221,
+      "bias": -0.0001,
+      "under_1_unit_share": 0.9815,
+      "folds": 2,
+      "test_rows_per_fold": [
+        840,
+        840
+      ]
+    }
+  }
+}
